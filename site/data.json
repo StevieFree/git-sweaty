@@ -26495,6 +26495,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21146357486",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 5,
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21153114150",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 6,
+      "name": "Zwift - Race: Stage 3 - ZRacing - Watopia Islands - Seafoam Circuit (B)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21153449750",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 6,
+      "name": "Zwift - Pacer Group Ride with Betty",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21153922790",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50540,6 +50567,17 @@
           "distance": 47014.3,
           "elevation_gain": 351.0,
           "moving_time": 4824.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21153114150",
+            "21153449750",
+            "21153922790"
+          ],
+          "count": 3,
+          "distance": 63025.5,
+          "elevation_gain": 284.0,
+          "moving_time": 6174.0
         }
       },
       "VirtualRun": {
@@ -51081,7 +51119,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:13:08.923037+00:00",
+  "generated_at": "2026-11-28T22:01:24.962281+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

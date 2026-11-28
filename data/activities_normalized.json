@@ -38270,5 +38270,44 @@
     "start_date_local": "2026-11-27T12:31:54Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 19904.3,
+    "elevation_gain": 32.0,
+    "id": "21153114150",
+    "moving_time": 2056.0,
+    "name": "Zwift - Tempus Fugit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T05:35:38Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 18331.8,
+    "elevation_gain": 109.0,
+    "id": "21153449750",
+    "moving_time": 1651.0,
+    "name": "Zwift - Race: Stage 3 - ZRacing - Watopia Islands - Seafoam Circuit (B)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T06:11:30Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 24789.4,
+    "elevation_gain": 143.0,
+    "id": "21153922790",
+    "moving_time": 2467.0,
+    "name": "Zwift - Pacer Group Ride with Betty",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T06:39:43Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
