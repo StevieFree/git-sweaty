@@ -38309,5 +38309,18 @@
     "start_date_local": "2026-11-28T06:39:43Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 91440.3,
+    "elevation_gain": 914.0,
+    "id": "21166843430",
+    "moving_time": 10771.0,
+    "name": "Zwift - Watt Goes Up Must Come Down in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T05:24:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
