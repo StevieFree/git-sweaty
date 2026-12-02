@@ -38322,5 +38322,44 @@
     "start_date_local": "2026-11-29T05:24:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 12273.7,
+    "elevation_gain": 225.0,
+    "id": "21196754925",
+    "moving_time": 1680.0,
+    "name": "Zwift - Tour Of Tewit Well in Yorkshire",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T19:04:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 25905.9,
+    "elevation_gain": 256.0,
+    "id": "21197033595",
+    "moving_time": 2416.0,
+    "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Lavender League Division 1 - Race 3 (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T19:35:16Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 19406.5,
+    "elevation_gain": 59.0,
+    "id": "21197240159",
+    "moving_time": 2302.0,
+    "name": "Zwift - Tick Tock in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T20:16:22Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
