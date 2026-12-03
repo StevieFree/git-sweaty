@@ -26558,6 +26558,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21197240159",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 14,
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21206732169",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 14,
+      "name": "Zwift - Classique in London",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21206827127",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50634,6 +50652,16 @@
           "distance": 57586.100000000006,
           "elevation_gain": 540.0,
           "moving_time": 6398.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21206732169",
+            "21206827127"
+          ],
+          "count": 2,
+          "distance": 25997.6,
+          "elevation_gain": 57.0,
+          "moving_time": 2623.0
         }
       },
       "VirtualRun": {
@@ -51175,7 +51203,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:51:37.389010+00:00",
+  "generated_at": "2026-12-03T17:01:00.980566+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

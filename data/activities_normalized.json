@@ -38361,5 +38361,31 @@
     "start_date_local": "2026-12-01T20:16:22Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 19922.6,
+    "elevation_gain": 32.0,
+    "id": "21206732169",
+    "moving_time": 2017.0,
+    "name": "Zwift - Tempus Fugit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T14:11:03Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 6075.0,
+    "elevation_gain": 25.0,
+    "id": "21206827127",
+    "moving_time": 606.0,
+    "name": "Zwift - Classique in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T14:44:57Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
