@@ -26576,6 +26576,42 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21206827127",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 17,
+      "name": "Zwift - Giza",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21220657516",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 8,
+      "name": "Zwift - Fine and Sandy in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21226893516",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 9,
+      "name": "Zwift - Race: Stage 4 - ZRacing - Watopia Islands - Crit Cross (B)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21227382519",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 9,
+      "name": "Zwift - Watopia's Waistband in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21227970230",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50662,6 +50698,26 @@
           "distance": 25997.6,
           "elevation_gain": 57.0,
           "moving_time": 2623.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21220657516"
+          ],
+          "count": 1,
+          "distance": 36931.5,
+          "elevation_gain": 227.0,
+          "moving_time": 4161.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21226893516",
+            "21227382519",
+            "21227970230"
+          ],
+          "count": 3,
+          "distance": 71116.9,
+          "elevation_gain": 290.0,
+          "moving_time": 7540.0
         }
       },
       "VirtualRun": {
@@ -51203,7 +51259,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T17:01:00.980566+00:00",
+  "generated_at": "2026-12-04T22:19:03.641716+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

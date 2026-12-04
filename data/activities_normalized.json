@@ -38387,5 +38387,57 @@
     "start_date_local": "2026-12-02T14:44:57Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 36931.5,
+    "elevation_gain": 227.0,
+    "id": "21220657516",
+    "moving_time": 4161.0,
+    "name": "Zwift - Giza",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T17:07:22Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 13913.0,
+    "elevation_gain": 111.0,
+    "id": "21226893516",
+    "moving_time": 1784.0,
+    "name": "Zwift - Fine and Sandy in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T08:34:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 29143.7,
+    "elevation_gain": 77.0,
+    "id": "21227382519",
+    "moving_time": 2524.0,
+    "name": "Zwift - Race: Stage 4 - ZRacing - Watopia Islands - Crit Cross (B)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T09:11:32Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 28060.2,
+    "elevation_gain": 102.0,
+    "id": "21227970230",
+    "moving_time": 3232.0,
+    "name": "Zwift - Watopia's Waistband in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T09:59:08Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
