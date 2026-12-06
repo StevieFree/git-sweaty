@@ -38452,5 +38452,57 @@
     "start_date_local": "2026-12-05T06:26:49Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 7145.4,
+    "elevation_gain": 145.0,
+    "id": "21248852129",
+    "moving_time": 1050.0,
+    "name": "Zwift - Grand Central Circuit in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T05:38:51Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 8167.8,
+    "elevation_gain": 71.0,
+    "id": "21249083242",
+    "moving_time": 888.0,
+    "name": "Zwift - The Epiloch in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T05:56:44Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 4652.1,
+    "elevation_gain": 24.0,
+    "id": "21249245021",
+    "moving_time": 470.0,
+    "name": "Zwift - Pacer Group Ride with Maria",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T06:15:07Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 74854.7,
+    "elevation_gain": 432.0,
+    "id": "21251051483",
+    "moving_time": 8454.0,
+    "name": "Zwift - Navig8 in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T06:24:04Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

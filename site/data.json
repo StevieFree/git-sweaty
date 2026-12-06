@@ -26621,6 +26621,42 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21238354645",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 5,
+      "name": "Zwift - Grand Central Circuit in New York",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21248852129",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 5,
+      "name": "Zwift - The Epiloch in Scotland",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21249083242",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 6,
+      "name": "Zwift - Pacer Group Ride with Maria",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21249245021",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 6,
+      "name": "Zwift - Navig8 in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21251051483",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50736,6 +50772,18 @@
           "distance": 67823.8,
           "elevation_gain": 252.0,
           "moving_time": 7227.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21248852129",
+            "21249083242",
+            "21249245021",
+            "21251051483"
+          ],
+          "count": 4,
+          "distance": 94820.0,
+          "elevation_gain": 672.0,
+          "moving_time": 10862.0
         }
       },
       "VirtualRun": {
@@ -51277,7 +51325,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:08:53.401997+00:00",
+  "generated_at": "2026-12-06T22:14:38.441812+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
