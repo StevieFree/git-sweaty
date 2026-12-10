@@ -38504,5 +38504,57 @@
     "start_date_local": "2026-12-06T06:24:04Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 15061.6,
+    "elevation_gain": 80.0,
+    "id": "21280711505",
+    "moving_time": 1669.0,
+    "name": "Zwift - Croissant in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:05:47Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 20384.9,
+    "elevation_gain": 155.0,
+    "id": "21280923137",
+    "moving_time": 1892.0,
+    "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Lavender League Division 1 - Race 4 (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:35:31Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 9474.7,
+    "elevation_gain": 136.0,
+    "id": "21281041831",
+    "moving_time": 1191.0,
+    "name": "Zwift - Cobbled Climbs in Richmond",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T20:08:42Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 11466.7,
+    "elevation_gain": 92.0,
+    "id": "21281151895",
+    "moving_time": 1273.0,
+    "name": "Zwift - Innsbruckring in Innsbruck",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T20:29:00Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
