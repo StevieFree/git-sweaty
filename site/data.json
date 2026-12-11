@@ -26693,6 +26693,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21281151895",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 5,
+      "name": "Zone 3 x 5 with Sprints",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21296647646",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 6,
+      "name": "Zwift - Lutece Express in Paris",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21296836200",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50832,6 +50850,16 @@
           "distance": 56387.899999999994,
           "elevation_gain": 463.0,
           "moving_time": 6025.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21296647646",
+            "21296836200"
+          ],
+          "count": 2,
+          "distance": 62273.7,
+          "elevation_gain": 78.0,
+          "moving_time": 6404.0
         }
       },
       "VirtualRun": {
@@ -51373,7 +51401,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:28:27.860220+00:00",
+  "generated_at": "2026-12-11T07:27:04.933258+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

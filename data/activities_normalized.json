@@ -38556,5 +38556,31 @@
     "start_date_local": "2026-12-08T20:29:00Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 52269.5,
+    "elevation_gain": 18.0,
+    "id": "21296647646",
+    "moving_time": 5361.0,
+    "name": "Zone 3 x 5 with Sprints",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T05:03:36Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 10004.2,
+    "elevation_gain": 60.0,
+    "id": "21296836200",
+    "moving_time": 1043.0,
+    "name": "Zwift - Lutece Express in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T06:33:24Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
