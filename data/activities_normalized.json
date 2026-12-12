@@ -38582,5 +38582,31 @@
     "start_date_local": "2026-12-10T06:33:24Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 49306.9,
+    "elevation_gain": 257.0,
+    "id": "21307841056",
+    "moving_time": 5556.0,
+    "name": "Zwift - Island Interlude in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T05:05:19Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 12993.7,
+    "elevation_gain": 50.0,
+    "id": "21308095868",
+    "moving_time": 1432.0,
+    "name": "Zwift - Beach Island Loop in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T06:38:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
