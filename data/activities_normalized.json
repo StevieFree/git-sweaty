@@ -38764,5 +38764,57 @@
     "start_date_local": "2026-12-17T05:44:37Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 12439.3,
+    "elevation_gain": 67.0,
+    "id": "21415418128",
+    "moving_time": 1394.0,
+    "name": "Zwift - Sprinter's Playground in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T17:29:19Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 11132.5,
+    "elevation_gain": 205.0,
+    "id": "21415558477",
+    "moving_time": 1566.0,
+    "name": "Zwift - Tour Of Tewit Well in Yorkshire",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T17:53:57Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 9300.1,
+    "elevation_gain": 108.0,
+    "id": "21415647602",
+    "moving_time": 1071.0,
+    "name": "Zwift - Hilly Route in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T18:21:49Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 12173.9,
+    "elevation_gain": 114.0,
+    "id": "21415750429",
+    "moving_time": 1288.0,
+    "name": "Zwift - London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T18:41:06Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

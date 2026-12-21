@@ -26837,6 +26837,42 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21376933243",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 17,
+      "name": "Zwift - Sprinter's Playground in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21415418128",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 17,
+      "name": "Zwift - Tour Of Tewit Well in Yorkshire",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21415558477",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 18,
+      "name": "Zwift - Hilly Route in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21415647602",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 18,
+      "name": "Zwift - London Flat in London",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21415750429",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51047,6 +51083,18 @@
           "distance": 53924.600000000006,
           "elevation_gain": 274.0,
           "moving_time": 5604.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21415418128",
+            "21415558477",
+            "21415647602",
+            "21415750429"
+          ],
+          "count": 4,
+          "distance": 45045.8,
+          "elevation_gain": 494.0,
+          "moving_time": 5319.0
         }
       },
       "VirtualRun": {
@@ -51597,7 +51645,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:02:20.737055+00:00",
+  "generated_at": "2026-12-21T22:22:54.033934+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
