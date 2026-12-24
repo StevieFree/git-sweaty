@@ -26909,6 +26909,33 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21447035951",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 13,
+      "name": "Pre Rapha",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21447539537",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 14,
+      "name": "Zwift - Two Village Loop in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21447727054",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 10,
+      "name": "Day 1: Rapha Festive 500 Ride 2026",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21457773446",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51142,6 +51169,25 @@
           "distance": 58387.9,
           "elevation_gain": 500.0,
           "moving_time": 6195.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21447539537",
+            "21447727054"
+          ],
+          "count": 2,
+          "distance": 48590.0,
+          "elevation_gain": 257.0,
+          "moving_time": 5046.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21457773446"
+          ],
+          "count": 1,
+          "distance": 100203.0,
+          "elevation_gain": 156.0,
+          "moving_time": 9184.0
         }
       },
       "VirtualRun": {
@@ -51701,7 +51747,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:27:28.767708+00:00",
+  "generated_at": "2026-12-24T20:27:53.768745+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

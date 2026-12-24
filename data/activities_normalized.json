@@ -38868,5 +38868,44 @@
     "start_date_local": "2026-12-23T13:19:41Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 35532.7,
+    "elevation_gain": 169.0,
+    "id": "21447539537",
+    "moving_time": 3613.0,
+    "name": "Pre Rapha",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T13:34:05Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 13057.3,
+    "elevation_gain": 88.0,
+    "id": "21447727054",
+    "moving_time": 1433.0,
+    "name": "Zwift - Two Village Loop in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T14:36:19Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 100203.0,
+    "elevation_gain": 156.0,
+    "id": "21457773446",
+    "moving_time": 9184.0,
+    "name": "Day 1: Rapha Festive 500 Ride 2026",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T10:00:36Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
