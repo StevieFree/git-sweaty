@@ -26936,6 +26936,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21457773446",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 13,
+      "name": "Day 2: Rapha Festive 500 Ride 2026",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21466803645",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51188,6 +51197,15 @@
           "distance": 100203.0,
           "elevation_gain": 156.0,
           "moving_time": 9184.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21466803645"
+          ],
+          "count": 1,
+          "distance": 60343.8,
+          "elevation_gain": 88.0,
+          "moving_time": 5798.0
         }
       },
       "VirtualRun": {
@@ -51747,7 +51765,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:24:22.968079+00:00",
+  "generated_at": "2026-12-26T19:16:22.488977+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

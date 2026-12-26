@@ -38907,5 +38907,18 @@
     "start_date_local": "2026-12-24T10:00:36Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 60343.8,
+    "elevation_gain": 88.0,
+    "id": "21466803645",
+    "moving_time": 5798.0,
+    "name": "Day 2: Rapha Festive 500 Ride 2026",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-25T13:26:50Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
