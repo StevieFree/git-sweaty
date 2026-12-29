@@ -38920,5 +38920,18 @@
     "start_date_local": "2026-12-25T13:26:50Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 45994.9,
+    "elevation_gain": 69.0,
+    "id": "21501723618",
+    "moving_time": 4423.0,
+    "name": "Still sick but needed to move",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-28T13:40:28Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

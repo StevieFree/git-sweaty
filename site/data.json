@@ -26945,6 +26945,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21466803645",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 13,
+      "name": "Still sick but needed to move",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21501723618",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51206,6 +51215,15 @@
           "distance": 60343.8,
           "elevation_gain": 88.0,
           "moving_time": 5798.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21501723618"
+          ],
+          "count": 1,
+          "distance": 45994.9,
+          "elevation_gain": 69.0,
+          "moving_time": 4423.0
         }
       },
       "VirtualRun": {
@@ -51765,7 +51783,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:26:28.538435+00:00",
+  "generated_at": "2026-12-29T00:03:42.163177+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
