@@ -26954,6 +26954,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21501723618",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 9,
+      "name": "Zwift - Pacer Group Ride with World Record",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21511366691",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 10,
+      "name": "Rapha: \ud83e\udd22 and \ud83d\ude34",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21513284911",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51224,6 +51242,16 @@
           "distance": 45994.9,
           "elevation_gain": 69.0,
           "moving_time": 4423.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21511366691",
+            "21513284911"
+          ],
+          "count": 2,
+          "distance": 109112.7,
+          "elevation_gain": 168.0,
+          "moving_time": 9746.0
         }
       },
       "VirtualRun": {
@@ -51783,7 +51811,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T00:03:42.163177+00:00",
+  "generated_at": "2026-12-29T21:44:19.854320+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

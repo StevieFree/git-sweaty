@@ -38933,5 +38933,31 @@
     "start_date_local": "2026-12-28T13:40:28Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 7925.7,
+    "elevation_gain": 11.0,
+    "id": "21511366691",
+    "moving_time": 764.0,
+    "name": "Zwift - Pacer Group Ride with World Record",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-29T09:47:03Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 101187.0,
+    "elevation_gain": 157.0,
+    "id": "21513284911",
+    "moving_time": 8982.0,
+    "name": "Rapha: \ud83e\udd22 and \ud83d\ude34",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-29T10:00:28Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
