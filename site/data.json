@@ -26972,6 +26972,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21513284911",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 10,
+      "name": "Almost Party Time",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21526456769",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51252,6 +51261,15 @@
           "distance": 109112.7,
           "elevation_gain": 168.0,
           "moving_time": 9746.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21526456769"
+          ],
+          "count": 1,
+          "distance": 118187.0,
+          "elevation_gain": 180.0,
+          "moving_time": 11351.0
         }
       },
       "VirtualRun": {
@@ -51811,7 +51829,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:44:19.854320+00:00",
+  "generated_at": "2026-12-30T23:36:15.641101+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",

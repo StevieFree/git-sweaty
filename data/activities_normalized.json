@@ -38959,5 +38959,18 @@
     "start_date_local": "2026-12-29T10:00:28Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 118187.0,
+    "elevation_gain": 180.0,
+    "id": "21526456769",
+    "moving_time": 11351.0,
+    "name": "Almost Party Time",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T10:58:38Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
