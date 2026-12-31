@@ -38972,5 +38972,18 @@
     "start_date_local": "2026-12-30T10:58:38Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 70595.8,
+    "elevation_gain": 348.0,
+    "id": "21538109413",
+    "moving_time": 6759.0,
+    "name": "Rapha 500 Done and 2026 in the Books",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T11:03:30Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

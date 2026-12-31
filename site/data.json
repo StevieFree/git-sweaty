@@ -26981,6 +26981,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21526456769",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 11,
+      "name": "Rapha 500 Done and 2026 in the Books",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21538109413",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51270,6 +51279,15 @@
           "distance": 118187.0,
           "elevation_gain": 180.0,
           "moving_time": 11351.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21538109413"
+          ],
+          "count": 1,
+          "distance": 70595.8,
+          "elevation_gain": 348.0,
+          "moving_time": 6759.0
         }
       },
       "VirtualRun": {
@@ -51829,7 +51847,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:36:15.641101+00:00",
+  "generated_at": "2026-12-31T21:12:12.745128+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
