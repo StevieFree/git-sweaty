@@ -38985,5 +38985,18 @@
     "start_date_local": "2026-12-31T11:03:30Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 31507.0,
+    "elevation_gain": 284.0,
+    "id": "21547905612",
+    "moving_time": 3742.0,
+    "name": "\u201827 Account Opened",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2027-01-01T11:14:49Z",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
